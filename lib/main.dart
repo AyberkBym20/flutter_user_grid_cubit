@@ -16,7 +16,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MultiBlocProvider(
       providers: [
-        BlocProvider(create: (context) => UserGridCubit(MockUserRepository()))
+        BlocProvider(
+          create: (context) => UserGridCubit(MockUserRepository())..fetchUser(),
+        )
       ],
       child: MaterialApp(
         title: 'Flutter Demo',
