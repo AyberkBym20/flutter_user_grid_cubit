@@ -6,6 +6,14 @@ class UserGridInitial extends UserState {}
 
 class UserGridLoading extends UserState {}
 
-class UserGridLoaded extends UserState {}
+class UserGridLoaded extends UserState {
+  final List<UserModel> users;
 
-class UserGridError extends UserState {}
+  UserGridLoaded({required this.users});
+}
+
+class UserGridError extends UserState {
+  final String message;
+
+  UserGridError({required this.message});
+}
