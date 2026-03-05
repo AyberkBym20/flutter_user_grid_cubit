@@ -9,12 +9,13 @@ class UserCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       elevation: 4,
+      color: Colors.white,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadiusGeometry.all(Radius.circular(12)),
       ),
       child: Column(children: [
         CircleAvatar(
-          radius: 30,
+          radius: 0,
           child: Image.asset('image/${user.imageUrl}'),
         ),
         Text(

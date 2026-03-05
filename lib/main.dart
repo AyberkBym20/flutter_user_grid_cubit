@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:user_gridview/data/repositories/user_repository.dart';
 import 'package:user_gridview/logic/cubits/user_grid/user_grid_cubit.dart';
-import 'package:user_gridview/logic/views/user_grid_screen.dart';
+import 'package:user_gridview/logic/cubits/user_grid/user_grid_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -22,6 +22,7 @@ class MyApp extends StatelessWidget {
       ],
       child: MaterialApp(
         title: 'Flutter Demo',
+        debugShowCheckedModeBanner: false,
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
           useMaterial3: true,
