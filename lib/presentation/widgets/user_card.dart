@@ -14,9 +14,14 @@ class UserCard extends StatelessWidget {
         borderRadius: BorderRadiusGeometry.all(Radius.circular(12)),
       ),
       child: Column(children: [
-        CircleAvatar(
-          radius: 0,
-          child: Image.asset('image/${user.imageUrl}'),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(48),
+          child: Image.asset(
+            'image/${user.imageUrl}',
+            width: 100,
+            height: 100,
+            fit: BoxFit.contain,
+          ),
         ),
         Text(
           user.name,
